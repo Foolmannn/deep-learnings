@@ -23,6 +23,10 @@ Suppose we want to build a model that identifies whether an image contains a cat
 
 A CNN learns features progressively\:
 
+![](../images/cnn/cnn1.jpg)
+![](../images/cnn/cnn2.jpg)
+![](../images/cnn/cnn3.jpg)
+
 1. Initial layers detect simple edges and lines.
 2. Middle layers detect textures, curves, and patterns.
 3. Deeper layers detect complex shapes such as eyes, ears, and faces.
@@ -76,7 +80,7 @@ CNN uses three important ideas\:
 ## 3. Architecture of CNN
 
 A typical CNN consists of several layers arranged sequentially.
-
+![](../images/cnn/cnn_architecture.jpg)
 The main components are\:
 
 1. Input Layer
@@ -155,6 +159,9 @@ For example\:
 - Some detect vertical edges.
 - Some detect diagonal edges.
 - Some detect curves and textures.
+![](../images/cnn/filter0.jpg)
+![](../images/cnn/filter1.jpg)
+![](../images/cnn/filter2.jpg)
 
 ### 5.1 What is a filter/kernel?
 
@@ -228,6 +235,7 @@ The process involves\:
 6. Repeat until the entire image is processed.
 
 The resulting matrix is called a **Feature Map** or **Activation Map**\.
+![](../images/cnn/cnn4.jpg)
 
 ### 5.3 Feature Maps
 
@@ -304,6 +312,7 @@ Suppose a 3 × 3 filter is applied to an image.
 - Stride = 1: Moves one pixel at a time.
 - Stride = 2: Moves two pixels at a time.
 - Stride = 3: Moves three pixels at a time.
+![](../images/cnn/stride.jpg)
 
 A larger stride reduces the spatial dimensions of the output feature map.
 
@@ -326,6 +335,7 @@ There are two commonly used padding types.
 - Padding is added around the image.
 - For stride 1, it generally preserves the height and width.
 - Boundary information is better retained.
+![](../images/cnn/padding.jpg)
 
 ### 6.4 Output Size Formula
 
@@ -460,6 +470,7 @@ After applying 2 × 2 pooling with stride 2, the output becomes\:
 $$
 2\times2
 $$
+![](../images/cnn/max_pooling.jpg)
 
 ### Why do we need pooling?
 
@@ -522,6 +533,7 @@ $$
 7&9
 \end{bmatrix}
 $$
+![](../images/cnn/max_pooling1.jpg)
 
 **Advantages\:**
 
@@ -558,6 +570,7 @@ $$
 4&6.75
 \end{bmatrix}
 $$
+![](../images/cnn/max_pooling2.jpg)
 
 ### Difference between Max Pooling and Average Pooling
 
@@ -617,6 +630,7 @@ After flattening\:
 $$
 3136\times1
 $$
+![](../images/cnn/max_pooling3.jpg)
 
 **Important\:** Flattening does not perform feature extraction or learn weights. It simply reshapes the data.
 
@@ -653,6 +667,7 @@ Where\:
 - $f$ \= Activation function
 
 ---
+![](../images/cnn/fully_connected_layers.jpg)
 
 ## 11. Output Layer
 
@@ -715,6 +730,7 @@ The model predicts Cat because it has the highest probability.
 ## 12. Complete Working Process of CNN
 
 Let's understand the complete workflow using a cat-and-dog image classification example.
+![](../images/cnn/cnn_working_process.jpg)
 
 | Step | Layer | Operation |
 |--------|--------|--------|
@@ -825,6 +841,7 @@ Where\:
 The process repeats over multiple batches and epochs.
 
 Gradually, the CNN learns useful filters and improves its classification performance.
+![](../images/cnn/cnn_training.jpg)
 
 **Important connection with your previous Deep Learning topics\:**
 
@@ -1225,6 +1242,7 @@ Several CNN architectures have been developed to improve image recognition perfo
 - One of the earliest successful CNN architectures.
 - Developed for handwritten digit recognition.
 - Uses convolution, subsampling, and fully connected layers.
+![](../images/cnn/lenet.jpg)
 
 ---
 
@@ -1233,6 +1251,7 @@ Several CNN architectures have been developed to improve image recognition perfo
 - Won the ImageNet Large Scale Visual Recognition Challenge in 2012.
 - Used ReLU, dropout, and GPU training.
 - Helped popularize deep CNNs.
+![](../images/cnn/alexnet.jpg)
 
 ---
 
@@ -1241,6 +1260,7 @@ Several CNN architectures have been developed to improve image recognition perfo
 - Uses multiple small 3 × 3 convolution filters.
 - Has architectures such as VGG16 and VGG19.
 - Known for its simple and uniform architecture.
+![](../images/cnn/vggnet.jpg)
 
 ---
 
@@ -1249,6 +1269,7 @@ Several CNN architectures have been developed to improve image recognition perfo
 - Uses Inception modules.
 - Applies multiple filter sizes in parallel.
 - Uses 1 × 1 convolutions to reduce computational cost.
+![](../images/cnn/googlenet.jpg)
 
 ---
 
@@ -1257,6 +1278,7 @@ Several CNN architectures have been developed to improve image recognition perfo
 - Introduces residual connections (skip connections).
 - Helps train very deep neural networks.
 - Addresses degradation problems associated with increasing network depth.
+![](../images/cnn/resnet.jpg)
 
 ---
 
@@ -1265,6 +1287,7 @@ Several CNN architectures have been developed to improve image recognition perfo
 - Designed for mobile and resource-constrained devices.
 - Uses depthwise separable convolutions.
 - Reduces computational requirements and model size.
+![](../images/cnn/mobilenet.jpg)
 
 ---
 
@@ -1307,26 +1330,32 @@ Several CNN architectures have been developed to improve image recognition perfo
 **Medical imaging**
 
 Detecting abnormalities in X-rays, CT scans, and MRI images.
+![](../images/cnn/app0.jpg)
 
 **Self-driving vehicles**
 
 Detecting vehicles, pedestrians, traffic signs, and road boundaries.
+![](../images/cnn/app1.jpg)
 
 **Face recognition**
 
 Detecting and recognizing faces.
+![](../images/cnn/app2.jpg)
 
 **Agriculture**
 
 Identifying plant diseases and crop conditions.
+![](../images/cnn/app3.jpg)
 
 **Industrial inspection**
 
 Detecting defects in manufactured products.
+![](../images/cnn/app4.jpg)
 
 **Remote sensing**
 
 Land-use classification, satellite image analysis, and environmental monitoring.
+![](../images/cnn/app5.jpg)
 
 ---
 
@@ -1395,6 +1424,7 @@ Data augmentation artificially increases training data diversity through transfo
 - Zooming
 - Cropping
 - Brightness adjustment
+![](../images/cnn/data_aug.jpg)
 
 ### Transfer Learning
 
@@ -1462,45 +1492,11 @@ This is particularly useful when the available dataset is small.
 
 These are useful resources for understanding CNN mathematically and visually\:
 
-1. Stanford CS231n – Convolutional Neural Networks — Detailed explanation of convolution, pooling, filters, and CNN architecture.
-2. Stanford CS230 – CNN Cheatsheet — Useful formulas and architecture summaries.
-3. Stanford CNN Lecture — Video lecture explaining convolutional networks.
-4. University of Washington – CNN with PyTorch — Practical CNN implementation.
+1. Stanford CS231n – Convolutional Neural Networks — Detailed explanation of convolution, pooling, filters, and CNN architecture.https://cs231n.github.io/convolutional-networks/
+2. Stanford CS230 – CNN Cheatsheet — Useful formulas and architecture summaries.https://web.stanford.edu/~shervine/teaching/cs-230/cheatsheet-convolutional-neural-networks/
+3. Stanford CNN Lecture — Video lecture explaining convolutional networks.https://www.youtube.com/watch?v=bNb2fEVKeEo
+4. University of Washington – CNN with PyTorch — Practical CNN implementation.https://courses.cs.washington.edu/courses/cse446/21au/sections/08/convolutional_networks.html
 
 ---
 
-## 25. Practice Questions
 
-Use these questions to check your understanding.
-
-![PyImageSearch Gurus: Computer Vision and OpenCV Course](https://images.openai.com/static-rsc-4/IwerLeFkaAFf-ck8IghOHggQdTuKK8GgjAOj0dMLS7EsFKxc3h_No_HImuJQ5R8D3JODdwHRUsgsKf0PYn0Ma9SqWbUWdZ4QSx661EhCXHN1BpcTl4qLtqn3GfUwhvvYOzn403VtJXFPeuN6PHqbnohXcX0jQZej9Wjg9PEpg_CDYtByal3de-nHE_DV2oNP?purpose=fullsize)
-
-![1) Visualizing the layers of DNN - 한땀한땀 딥러닝 컴퓨터 비전 백과사전](https://images.openai.com/static-rsc-4/tTRQf7WzOEAWAg1ROfJ6uu4cl7blE9uIKM5c3w5jcy0QMBjWRBCfJp5S6zVmO0-FxIysHAL_A2hRYnNg-YnpHg8GSFj3J97iMmuCbDobWVwJL2qHSazu6yN09In_D5PTd_mDWoRPT1h75HVe5YQcWp1ZnYOXA02cHvHzOxX8etYBM7gJzIjjrpvfFVB3b4n-?purpose=fullsize)
-
-![Checking your browser - reCAPTCHA](https://images.openai.com/static-rsc-4/QBiVIqmdjBQC_I1ghbNtTLcP3B89fO5U49sGMCkUqoXZyUPhLqpghb81yrBWRCWdCLcZkkTENIFK-C0WHO5o3CRbGUUNOU6zRN-Rko3HwzDb_zq5tNMsdvWw6yejGGGCOpLra6ugNpcxwIBf8vaEtdoGxN7G3ZM6yF0nEuGYoNvUjwUuwrYfMA6wKpGzSB7U?purpose=fullsize)
-
-![Scientific Machine Learning – SciML](https://images.openai.com/static-rsc-4/3U57ZlAywRYvOWknwJjcMu8ONW6YT2zLmGYx1hSfn8EVCNOrqxWx3KTcfgq9AdsKOCVIevbyL2r65neG29YkbZBHgX_8v142tTtKJDzhocp-rbKsssT4ZEqVrtjIAERzLXKo799l5dt8v8SuiKH1P0EnN5Tvm-tLHpjEvJvskTFBforrcqVRwf5sC7phYYqA?purpose=fullsize)
-
-![Convolutional neural networks.](https://images.openai.com/static-rsc-4/h5cMASFvVmxnUJw2QAfieARRtH_WGSw3tJZXLHWZ67wwnktfa6z1ssTRNZlGcXbn56K1kqRECjGvd2-SHVq2EzSdy1pAaDQTjPvUE1Hbh57D2KyPyxChpu2vL29DryHvPwg0YIZRW1EW_RWsRpPFDjRJU6Wz6pzCZEXdPsygKCdtLto8xjyQ_Hya0tzW7lho?purpose=fullsize)
-
-![Convolutional Neural Networks and Image Embeddings](https://images.openai.com/static-rsc-4/IbKm3HSEwugR9AoUjoVBIDSHL1MjQlwo3YkmN1haxfQcQeU6xsnppoa0UrE1NSPSx3vdQWNDiY-aUgcVerb7E095rANM1sXcSbD__ebnadtZ2qJNKvl3sLZnaR1Sb31u-oCbng9fr_AoiF0YaPJtWVuoObPely2TNvLbCTurDTNc-uarFtRnLXgvcQJdgAKW?purpose=fullsize)
-
-![Deep learning: Convolutional Neural Networks for medical image classification](https://images.openai.com/static-rsc-4/hiPbxI_QdaWT-4jMqcX0fDdAgv_fICVl2y3m8Gt9goJYlhS9DYA66yogAuY4Lp7Yi4wpt9HCotMeqCMiJCBjbMSFgP-U6Y5J2CH_b1Oi6Mx2X_6miAyLpI2MPrfPMeCKUON_UVLnQiK1l98M8_sAvIAK9630wtHMxlibyy9LJgYv86rhNBiMOFXuDg182XdL?purpose=fullsize)
-
-![Artificial Neural Networks (ANN): Understanding the Complete Architecture | by Learner | May, 2026 | Medium](https://images.openai.com/static-rsc-4/nEHeFc_T7DCIkgzGUdrRz7CrFlNfaKv9vDsFjRK0h7yyELq3sBMcfg9guc4cQ3DWXvx65rzQk1RdWyKbF2NXOddwzEJsioSDfWTWkPoluuuuHc_h9WinZfY5YF5qxy3UOUgLcaY_l8-AWu38QW01PdLnvZoeqUjdjYsHEbCbimnSs_9EE3I82E60L-dzxToH?purpose=fullsize)
-
-![Convolutional Neural Network: Layers, Types, & More](https://images.openai.com/static-rsc-4/WxYhxPRcwcBRElMba5eJ0o54I26zB9ZAu1tfQPpUcylrnw6g0uvgo4cePbAMTeKADpUyOB02uGbBmHkSPKU1zntrcM-Ggw5ddzPYKv1LLQuu1dr44YwT9S1izsGyKhM94g1BkAwjuO1Z8P4ce8TK1JCTsFfARepT82bp02_JKHKB1fya-yrmFOl8F2kuQ70V?purpose=fullsize)
-
-![CNN Padding: Valid vs. Same Explained! - Euron Daily | Euron Community](https://images.openai.com/static-rsc-4/G1TaVcYXXnKqWB_JxkEDyNnVDhvAYs-YevbBjiMMkeWOu4YxpGCHFpAdOyr2RL3U4iormTf2WmZ-_KJsXcmzeQZIzyLm7v2RqU6NLujyoZS1_iz7N4hXZTCPbZYkH0fffy484o6BiXSEEtM0X0WAGgiM3DFL3R0uvsJaObVwXW2dwV35bANaWW4_LxhneVbN?purpose=fullsize)
-
-![01. Multi-layer Perceptrons | KCnote Dev Blog](https://images.openai.com/static-rsc-4/YsPuhyU4tU40eflbmW5zmjBEjkuSAVZUjH9Lc9a7miBHyJGkxcfiFiRJuUr9XODDndW4ViMX3aPfMJ0MwDn76JyG36xai8B_uPaUzOMtEQoeZl4FGEMS68vu3dOAemklpNeumpASvJlp4SqEB2uVQFslsDboOw9HFFniPsJWrcNyS25jQgLp7IB6G42Pefkg?purpose=fullsize)
-
-![Convolutional Neural Network Models - Speaker Deck](https://images.openai.com/static-rsc-4/20e6VQG28DJz98bNYIopABbw0KT5uQGzHF638jDf0rgvhUv0baWufaemJPm9J3JuBeFJfJHUE1Ogzx2J9KbnFjewkw2iZhyTr6xiQi2HrUNNoMlzHaaR52Z07hRMYfZBIt_YAcd7DKr0ZuPXz8tKXmM2uQR5HXVIpKEjrA4R4jgn4tJcR7Gt4gosU23MPxSe?purpose=fullsize)
-
-![CNN Introduction](https://images.openai.com/static-rsc-4/gbCikrDOpBIGLkVzMQ5Qc_uOo0qaDXY5dj-QuIHxjGL3d3Ei64RjhNGx2Qeee8JCwaiNC63dKs-v4OEWAVVAUmTbwjiUsGLYE5nPibvoeAYl5f90jVncGoivnOvKwtPIh3KPz0-qc6l9emod1QIdmXoHdW7mEyZ3S5mO4j0CxZ5jSKQUfkK3MwGGQnnSlIF5?purpose=fullsize)
-
-![Layers in Artificial Neural Networks (ANN) - GeeksforGeeks](https://images.openai.com/static-rsc-4/kP8YuGCI1D7zxMUo6ebrgfCQJaHriV5xnJ7R-LFdqJeaXtdmyh8iHN8m4W8KGgjqX0LuqqoLBDARwo6JED4ENJ-uDcCBH0A8PySak_lFnwK92HXnrHWgKi2Uo0REhp_ppI1xUcLj3dYApukrEhQixi9mMAQQ54hFkpfsJpDO4TeHhFCA140-6REGJ8Lg6jF2?purpose=fullsize)
-
-![The Flattening and Full Connection Steps of Convolutional Neural Networks | Nick McCullum](https://images.openai.com/static-rsc-4/sw3HHapRmDCJKmEMxk7UvdUfXO3IjF6jOw9Aq52505Dpg1h00gELpjCE4XVpcz8RTGKlWv3i8RXr9ygoTO1-GASuvY7HI9QbrHjN5yDaIsPLWY-cmtL1haof4mo91q-hbmdrt41F4qTsPLh2CmjvAHqlRAbN7p7R9MJQVLN64Jg9zRJpUhoPfIWsUpYwUIoM?purpose=fullsize)
-
----
