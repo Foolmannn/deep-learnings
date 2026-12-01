@@ -449,18 +449,3 @@ Output\:
 **Key concept to remember\:** Convolution operations allow CNNs to automatically learn important spatial features from images by sliding learnable filters over input data and generating feature maps.
 
 ---
-
-## 12. Quick Revision Questions
-
-**Test your understanding** (/4 answered)
-
-![what is CNN? object detection YOLO and CNN. object detection basics | Medium](https://images.openai.com/static-rsc-4/6Qigo7H0kLhw00lfalCB6q57PtkD3kW_7rDNJcyHbFlXhKndpnli21KJ654VP1UTRgWWv-6JhwyKJjc6UYSy_WgsxuntIN497x-ZRP5sRqPLVgcuBQuS2QA4G2IAdgkJnzl9XI8fbQTBHgTTaZsLHmWYOIAKWBQVu53aAEsB4GSDqXjK-exKSJORgPv1U38-?purpose=fullsize)
-
-![A Comprehensive Guide to CNNs Part-1: The Fundamentals | by datafreak | Medium](https://images.openai.com/static-rsc-4/vptL_rxiaZI8EteRQmwgRnjd5H6fUIHPN6ywYjLS2UnItCbKfVnNVQ3oR7CsSt43dILr_roJuhFtRk1ytlA7-kXya0ItZ9ywbXzFGizTRdH-DcxqefX_uclOSZ49BZpY_2PEkT0-lZFcnSRfIbP9Ct1EN-YyCoRHXPM4YPFAZOVbx7h605xbZ0Jfco8-FTzl?purpose=fullsize)
-
-![Convolutional Neural Networks (CNNs) | by Halil İbrahim Hatun | Medium](https://images.openai.com/static-rsc-4/JV2-Wbk-c0elaN83DfOK6YyOMbIAW4TYwS6Fa0jnqGFzKU9GTNhd7GmcUsf-_X2f4eQoXDhYzfufAsWdSo2tG4Vb7ND6LZja3Br__bDSi_fSOoTxdHihyBBIoTQhmMwP2mUvCFe6hMiNqkLPnN7rAujE2pYUrBFPpkbwkXpRHTZziVeJNLajj_5eCVr4kMk_?purpose=fullsize)
-
-![Zero Padding in CNN. Have you heard about Zero padding while… | by Mohsin Mahmood | Medium](https://images.openai.com/static-rsc-4/zkEhV3BCmHQFXTkC9zjPUgnaOv55bnpNHpmk7QKx3a1v073F--Nbh-6Ij1M1Q-zD2sXuSIlQ69-HV3KAZMLGBa8Yp3ifiZZ136fB7YuTT_Wcs-FzKBMNE-N2lg2fG-eA4MDy6cPtLXVfA0-nfo5WBUGEKN_Vbdhs2W3HKHLaAn2-n_lIJcKEdVEstrXPfotV?purpose=fullsize)
-
----
-Powered by [AI Exporter](https://saveai.net)
