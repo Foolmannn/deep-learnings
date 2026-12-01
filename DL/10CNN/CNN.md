@@ -1,5 +1,5 @@
 # Convolutional Neural Network (CNN) in Deep Learning
-
+https://deeplizard.com/resource/pavq7noze2
 ## 1. Introduction to CNN
 
 A **Convolutional Neural Network (CNN)** is a type of Deep Neural Network (DNN) primarily designed to process data that has a grid-like structure, especially images.
