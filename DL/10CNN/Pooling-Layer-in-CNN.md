@@ -1,5 +1,5 @@
 # Pooling Layer in Convolutional Neural Network (CNN)
-
+https://deeplizard.com/resource/pavq7noze3
 ## 1. Introduction
 
 A **Pooling Layer** is an important component of a Convolutional Neural Network (CNN) that reduces the spatial dimensions (height and width) of feature maps while retaining the most important information.
