@@ -1,12 +1,4 @@
-> From: https://chatgpt.com/c/6b1d7f14-70b4-83ee-bde3-1074567adc84
 
-# you asked
-
-Forward propagations in RNN in detail
-
----
-
-# chatgpt response
 
 # Forward Propagation in Recurrent Neural Networks (RNN) – Detailed Notes
 
@@ -34,6 +26,9 @@ When processing the word "deep", the RNN also considers information from the pre
 This is the fundamental idea behind forward propagation in RNNs.
 
 ## 2. Basic Architecture of an RNN
+
+![](../images/rnn/rnn_artitecture.jpg)
+
 An RNN consists of three main components\:
 
 1. **Input Layer (x)\:** Receives sequential input data.
@@ -328,6 +323,7 @@ This is how an RNN maintains sequential information.
 ## 5. Forward Propagation Through Time (Unrolling an RNN)
 
 An RNN can be represented as a single recurrent cell or as an unrolled network across multiple time steps.
+![](../images/rnn/unrolled_RNN.jpg)
 
 Unrolling means representing the same RNN cell repeatedly for each time step.
 
@@ -354,6 +350,7 @@ This reduces the number of parameters and allows the RNN to process sequences of
 RNNs can be designed in different ways depending on the relationship between input and output sequences.
 
 **1\. One-to-One**
+![](../images/rnn/onetoone.jpg)
 
 One input produces one output. This is the conventional neural network arrangement, not a typical sequential RNN application.
 
@@ -362,6 +359,7 @@ Example: Basic image classification.
 ---
 
 **2\. One-to-Many**
+![](../images/rnn/onetomany.jpg)
 
 One input produces a sequence of outputs.
 
@@ -370,6 +368,7 @@ Example: Image caption generation.
 ---
 
 **3\. Many-to-One**
+![](../images/rnn/manytoone.jpg)
 
 Multiple inputs produce a single output.
 
@@ -378,6 +377,7 @@ Example: Sentiment analysis of a complete sentence.
 ---
 
 **4\. Many-to-Many**
+![](../images/rnn/manytomany.jpg)
 
 Multiple inputs produce multiple outputs.
 
@@ -532,7 +532,7 @@ These limitations are some of the reasons why LSTM and GRU architectures were de
 | Used to make predictions. | Used to train the RNN. |
 
 ---
-
+![](../images/rnn/forward_prop_RNN.jpg)
 ## 11. Conclusion
 
 Forward propagation is the process through which an RNN processes sequential inputs and generates outputs. At each time step, it combines the current input with the previous hidden state to calculate a new hidden state.
@@ -551,21 +551,3 @@ $$
 
 These two equations represent the core of forward propagation in a traditional RNN.
 
-**Next topic\:** Backpropagation Through Time (BPTT) in RNN, including the complete mathematical derivation, gradient calculations, and weight updates.
-
-![Understanding RNNs: Sequencing the Past for AI Before Generative AI Before the rise of transformers, Recurrent Neural Networks (RNNs) were the state of the art architecture for handling sequential… | Ashil Prasad p](https://images.openai.com/static-rsc-4/V7m6_e68L3g7fMYE_WhO6aiuNw_6EcyVkvf8EBZTNXioRKWWV1Efo-gc5LdExJ06rgp5dGOgfUwuRN5qej2bsL5XSz1fMjryHnHsnRaIJjhe41xVTkylwZiUv0PlFoE913czNBd6WQfzz7jao9GfqHD_UK8mRc0pyZQ6kcxK6kLb2_rHJfa6qLmpTaj1R_jp?purpose=fullsize)
-
-![A Deep Dive into Recurrent Neural Networks: Mastering Sequence Data](https://images.openai.com/static-rsc-4/7iun9FLdXRG-QCtQf2YHC2OXsC94JGOTbHWOGK2UyC-uKoL3utzDSwYLTbNxzYwOl3_H1pCdtiz4m4-hU20h_7MEtiBqDTo5XFU8tiLk-IRYFg9a1rEb-oXKsg8S-bdpI47AKwyfeOTutl00tsmTiuRb-rD_4SPURzGr0e1YJoGROpMHPwCR_YRbs6mwtWE0?purpose=fullsize)
-
-![The Evolution of Seq2Seq Models: From RNNs to Transformers to Intelligent AI Agents. | by venkatesh | Medium](https://images.openai.com/static-rsc-4/eZ9CN4ssnsb_28fxAZDtD-Ndd41iEipFzkTp-5AkuIoFC7Q_AMucO8QDnoP6SDuAQuPUCeGyajaFgV6a4tERN4Y0UT08ciPH1OOjRmnyFhJPIeD-N24xEB1ZYnwCa6iZhAelErLtFLbZHDxA50UITwMMQY04Iw-Xo0DrA8sY7OhdyrmeKaeNR-HTSyFnQkdI?purpose=fullsize)
-
-![Sequence model: from RNN to Attention](https://images.openai.com/static-rsc-4/RZKBJsFsdEi6We2tZdGKZjy-02kc6CNAUgWXHunh6_nN3FmiyHvrjcbo5IYQIF47_Y8lqasKNUn1s-JuXrvcvxLReZIflwroE50Dw5Yl9dxn5oznleslbH2_SYSEMBWDIZPYQmO-xrlrKh0WFbiYff18Us_PCjvySt0ln41A9EV0mBajrSpePsHqsN_1jQ-z?purpose=fullsize)
-
-![RNN from Scratch](https://images.openai.com/static-rsc-4/XNaQlnlAto0S1__mXdgttL3E9FiFePxgf5k3Qv3y_iEH8Boi564z1xsq_yuha_xYcyCNZh-ddE_s5Od_SidDlRGamCUq_TOKIYm8FWNqCKWK0RlM68cMgKJlCib8X56dI_pyLHfYdTeBq1kmTD1vBxfKRd5un3fCY0lH63ZA1kanpPiKECa2MdIt0d5YBL_m?purpose=fullsize)
-
-![Sequence model: from RNN to Attention](https://images.openai.com/static-rsc-4/s5zdLQnHh_JmpvWHhAtkeucyjQqDgkY_ki-iFSQUPAVVh4Ep529cA0bDO7v24tlXvenLr6CQOQudBPRNHw4TMGxEIi-d2dFlsIsHmBvz-en0AS_XPELB8--Xk-mS6w-DtHy38gtYKtHxXf2-qdEr1zfm-y8jmFzD2hI9jd7R1C5rmRQ9pwBOTKV7ru55IKGU?purpose=fullsize)
-
-![🔥PyTorch RNNs and LSTMs Explained (Acc 0.99) | Kaggle](https://images.openai.com/static-rsc-4/sDa6O_aluVWlVI0zs4QfdklRkWMgQIPEbngVdjiH1uaU91oF-q4X6sRpAACcHxVSv_DaOaIlVnxHvECqprTVtsSeZyWQpmS9yZAG_MFLLIfU1dy0l5oAl-VC3aQjUj3hCKJT-2tnwFDjeuCAqsyu1mR1rjnjBh4wgIJnY0ykTWn8afQ5DMbyXFrT-Y5DF6Q3?purpose=fullsize)
-
----
-Powered by [AI Exporter](https://saveai.net)
