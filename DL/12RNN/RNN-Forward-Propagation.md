@@ -16,7 +16,7 @@ For example, consider the sentence\:
 
 An RNN processes the sentence word by word\:
 
-- At time step 1: I
+- At time step 1: I` 
 - At time step 2: love
 - At time step 3: deep
 - At time step 4: learning
