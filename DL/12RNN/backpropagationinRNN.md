@@ -820,17 +820,6 @@ BPTT is used in many sequential learning applications.
 - **Types\:** Standard BPTT and Truncated BPTT.
 - **Optimizers\:** SGD, RMSprop and Adam.
 
-## 14. Important Exam Questions
-
-These are useful questions to prepare from this topic.
-
-1. What is Backpropagation Through Time (BPTT)? Explain its working mechanism with a suitable diagram.
-2. Explain the mathematical derivation of backpropagation in RNN.
-3. Differentiate between normal backpropagation and BPTT.
-4. Explain the vanishing gradient and exploding gradient problems in RNN.
-5. What is Truncated BPTT? Explain its advantages and disadvantages.
-6. Explain how weights and biases are updated during RNN backpropagation.
-7. Why are LSTM and GRU preferred over simple RNN for learning long-term dependencies?
 
 ---
 

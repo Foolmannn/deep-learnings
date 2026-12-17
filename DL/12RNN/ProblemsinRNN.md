@@ -497,29 +497,5 @@ Uses self-attention to model relationships between different sequence positions 
 
 ---
 
-## Important Exam Questions
-
-These are possible questions from this topic\:
-
-1. Explain the major problems and limitations of RNN.
-2. What is the vanishing gradient problem? Explain its causes, effects, and solutions.
-3. Explain the exploding gradient problem in RNN with an example.
-4. Differentiate between vanishing and exploding gradient problems.
-5. Why do traditional RNNs struggle with long-term dependencies?
-6. How does LSTM overcome the limitations of traditional RNN?
-7. Explain why RNNs are difficult to parallelize.
-8. Compare traditional RNN, LSTM, and GRU.
-
-**Important exam tip**
-
-For a 10-mark question on problems of RNN, prioritize\:
-
-- Vanishing gradient problem.
-- Exploding gradient problem.
-- Short-term memory limitation.
-- Long-term dependency problem.
-- Sequential computation and parallelization.
-
-Explain each with its cause, effects, an example, and possible solution. Include the vanishing-versus-exploding gradient comparison table.
 
 **Key takeaway\:** The biggest limitation of traditional RNNs is their difficulty in learning long-term dependencies, mainly because of vanishing and exploding gradients. LSTM and GRU were developed to address these problems using gating mechanisms.

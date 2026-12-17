@@ -1139,21 +1139,6 @@ Here\:
 
 ---
 
-## 21. Important Exam Questions
-
-These are useful questions to prepare after studying RNNs.
-
-1. What is a Recurrent Neural Network? Explain its architecture and working mechanism with a diagram.
-2. Explain the role of hidden states in RNN.
-3. Explain the different types of RNN architectures with examples.
-4. What is Backpropagation Through Time? Explain the training process of RNN.
-5. Explain the vanishing and exploding gradient problems in RNN.
-6. What is LSTM? Explain its architecture and the functions of its three gates.
-7. Explain GRU architecture with its working mechanism.
-8. Differentiate between RNN, LSTM, and GRU.
-9. Explain Bidirectional RNN and Stacked RNN.
-10. Discuss the advantages, disadvantages, and applications of RNN.
-
 ## 22. Final Summary
 
 **Evolution of recurrent neural networks**
