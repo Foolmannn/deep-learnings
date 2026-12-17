@@ -35,6 +35,7 @@ The RNN processes each word sequentially\:
 - Time step 4: interesting
 
 At every time step, the RNN maintains a hidden state that carries information from previous time steps.
+![](../images/rnn/simrnn.jpg)
 
 An RNN consists of three important components\:
 
@@ -85,6 +86,7 @@ In a normal feedforward neural network, errors are propagated backward through l
 However, in an RNN, the same recurrent weights are reused at every time step.
 
 Therefore, BPTT first unfolds the RNN into a feedforward-like structure across time and then applies the backpropagation algorithm.
+![](../images/rnn/backprop_through_time.jpg)
 
 ### Main idea of BPTT
 
@@ -336,6 +338,8 @@ The same process is performed for all weights and biases.
 ---
 
 ## 5. Complete BPTT Working Flow
+![](../images/rnn/backprop_through_time.jpg)
+
 The complete process can be summarized as follows\:
 
 **Input sequence**
@@ -425,6 +429,7 @@ If the repeated multiplications have an effective magnitude smaller than 1, the 
 - Apply proper weight initialization.
 - Use suitable activation functions.
 - Use architectures that provide better gradient flow.
+![](../images/rnn/rnn_vanishing_gradient.jpg)
 
 ### B. Exploding Gradient Problem
 
@@ -468,6 +473,7 @@ Where\:
 - $g_{new}$ \= Clipped gradient.
 
 It prevents extremely large gradient updates.
+![](../images/rnn/exploding_gradients.jpg)
 
 ### Vanishing vs Exploding Gradient
 
@@ -510,7 +516,7 @@ Truncated BPTT is a modified version of BPTT where gradients are propagated back
 For example, suppose the sequence contains 100 time steps.
 
 Instead of propagating gradients through all 100 steps, we may propagate through only the most recent 10 steps at a time.
-
+![](../images/rnn/truncated.jpg)
 **Advantages\:**
 
 - Requires less memory.
@@ -836,6 +842,7 @@ It is ordinary backpropagation applied to an RNN that has been unfolded across t
 
 The key difference is that an RNN's hidden state at one time step influences the hidden state at the next time step. Therefore, when calculating gradients, errors must travel backward through these recurrent connections.
 
+![](../images/rnn/backprop_through_time.jpg)
 **Remember this relationship\:**
 
 $$
@@ -844,19 +851,3 @@ $$
 
 Understanding this concept is essential before studying LSTM and GRU backpropagation, because both architectures build on the same fundamental idea of propagating gradients through time.
 
-![Developers: Exploring different types of neural networks | Qualcomm](https://images.openai.com/static-rsc-4/JTeMWQXB-y-6fGMeXvJsCovSX8YyUNvSBuJOo5ZMR86Hy4DfStHi5-L0HpiJIC01-gmKcb2agHteIywcsiSZ3-q9eSwi25ZosUo6Gun0b3ig-N2VFuNFSc62EsT8vnppZCpVUFwtSUtgfjr_PR5YQeAJnO7wcqP7WqUvsdA2Qq3TuV9HQhrdj8UuBy3_gXLP?purpose=fullsize)
-
-![MIT 6.S191: Recurrent Neural Networks | Lee's Blog](https://images.openai.com/static-rsc-4/cm6XGe6rWaCE81GuiU6pGeIWnnf704aN9koiq5eDZyMMfbQLdK5ElTRgx1ALmtVm9uZYkiGMwQednssq0FfMnQqMeFJYTGK2_yhFwHijMYipSjKCUnRUQOdXL_FhHHSHMYGTHnaRSISLlMl-i7Ho-Ie4OXskjDD4WiSR5-CNaiRY8OIJit-zUPlGcotiGETG?purpose=fullsize)
-
-![The Power of Recurrent Neural Networks: A Fun Introduction | by Mohit Mishra | Medium](https://images.openai.com/static-rsc-4/pMCkihRrYdQH5uzKHapVspG9c8efDqo0PGC3csF-qsLbRsw12hQF2_Ye_tAGXY4ueWDC4R5VYIPS2T0_q4bWfDgHB_s-0KsobPPPEfpjOIl0sxcz4pelL_RBxLPT_RNLQPN8x2rF8owbsv-Ce4dYhO767BUzm_-ncs7sJp13XczZ6Oxdd1cmoV7tyaZtpivY?purpose=fullsize)
-
-![Recurrent Neural Network (RNN). A recurrent neural network (RNN) is a… | by Farheenshaukat | Medium](https://images.openai.com/static-rsc-4/w48ryXkOrx_6HeNlPRvGcBC1XgszbyFn1HnMA2vlMLxE6v2fjM5brBEHBb9z6Y_TeYt58Yj6CsTlNQSnNKIhOx4NhuJxX7DoFC9VHnmEb27074AU-o8f6j-Bvw7LTmwnPZuM6jp4jlP-etNVql5VL1SrgoD7YjuTwmNZoMEtlb2gG-ZNRreFcjpXUfhuPxkj?purpose=fullsize)
-
-![Understand Recurrent Neural Networks (RNNs) and Long Short-Term Memory (LSTM) | by Mahdi Hammi | Medium](https://images.openai.com/static-rsc-4/ZCpEEP0_Mgnfv8I7mhcnppL5-J-ubPItViyEhBH4hxaCV_3ezWs2VajBiEmRXHbhhGANoWKJWTkf-p0bJxLQzLG6Q_KrlodkJXcek9BSBFqVExbQN3N-mzMxVexTH8l_oLLZMHNCnuCAIybY9ScdFTCxJFXTAvp7cYAuu-MJUYRS2OHszYAUYhsteuipkpzU?purpose=fullsize)
-
-![\[CS231n\] 10강. Recurrent Neural Networks (RNN)](https://images.openai.com/static-rsc-4/i8VLHihCz0TuzaQm32Rym0VQ8l8fN1xxRePR7dHlUv8p8_G5qHk3nJAbWCnf5QmDhhSdQOASoZuQyMyCQuMjZebpWgClSseFAbRYQqEL-lki1QHv7lBSpHoll-Ty2x_64s_W3OlEB5PMsX5pL1oMJd5fjLYOHc4Ny7rf_OpW65QuONFdNrJDXt030I6Vj-kf?purpose=fullsize)
-
-![Review: Recurrent Neural Network. Introduction to Recurrent Neural… | by Trọng Lâm | Medium](https://images.openai.com/static-rsc-4/cd3bJCAQSHjaBYepRiNCyvFvbiP47HoPaSp-jYCHUd4wF_gE5V6Z49YU8nV2nsNdNt37i9TDknxc636i2w9758SpdLp0_Ah8udKXn4FCOZK9uctADq-sQ2C-7WymYMRh2LbpgO4_jzy6cuVqSSWOHy1o98PAv_LBl5qGoeps2zvBeaNoQKDvIRCOD4xGanNn?purpose=fullsize)
-
----
-Powered by [AI Exporter](https://saveai.net)
