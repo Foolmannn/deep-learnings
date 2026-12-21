@@ -1,5 +1,7 @@
 # Long Short-Term Memory (LSTM) in Deep Learning
 
+https://colah.github.io/posts/2015-08-Understanding-LSTMs/
+
 ## 1. Introduction to LSTM
 
 **Long Short-Term Memory (LSTM)** is a special type of Recurrent Neural Network (RNN) designed to overcome the limitations of traditional RNNs, particularly the **vanishing gradient problem**\.
