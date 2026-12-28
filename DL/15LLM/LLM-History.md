@@ -200,7 +200,7 @@ GRUs generally have fewer parameters than LSTMs and can be computationally more 
 **Importance of RNN, LSTM and GRU\:**
 
 They introduced the ability to learn contextual relationships from sequential data, which was an important foundation for modern language models.
-
+![](../images/llm/rnn-gru-lstm.jpg)
 ### 3.5 Word2Vec (2013)
 
 Word2Vec, developed by Tomas Mikolov and colleagues at Google, was a major development in word representation.
@@ -276,6 +276,7 @@ Attention became one of the fundamental ideas behind Transformer architectures.
 ---
 
 ## 5. Transformer Revolution (2017)
+![](../images/llm/transformer.jpg)
 
 (Major breakthrough)
 
@@ -330,6 +331,9 @@ This approach is called **Pretraining and Fine-tuning**\.
 Instead of training a separate model from scratch for every task, one large model learns general language patterns and is subsequently adapted to downstream tasks.
 
 ### 6.1 GPT-1 (2018)
+
+![](../images/llm/GPT1.jpg)
+
 GPT stands for **Generative Pre-trained Transformer**\.
 
 OpenAI introduced GPT-1 in 2018.
@@ -354,6 +358,9 @@ The pretrained model was adapted using labeled datasets for tasks such as classi
 **Importance\:** GPT-1 demonstrated that generative pretraining followed by task-specific fine-tuning could produce strong NLP models.
 
 ### 6.2 BERT (2018)
+
+![](../images/llm/BERT.jpg)
+
 BERT stands for **Bidirectional Encoder Representations from Transformers**\.
 
 Google introduced BERT in October 2018.
@@ -502,6 +509,7 @@ Its training process involved three major stages\:
 - The language model generated responses.
 - The reward model evaluated them.
 - Reinforcement learning optimized the model to produce preferred responses.
+![](../images/llm/RL.jpg)
 
 This process is commonly referred to as RLHF.
 
@@ -616,6 +624,7 @@ For example, a multimodal model can\:
 Mixture of Experts is an architecture that uses multiple specialized neural network components called experts.
 
 Instead of activating every expert for every input, a routing mechanism selects a subset of experts.
+![](../images/llm/MOE.jpg)
 
 **Basic working\:**
 
@@ -677,6 +686,7 @@ An AI agent could\:
 4. Identify suitable options.
 5. Present the results.
 6. Potentially continue with booking when authorized.
+![](../images/llm/agentic.jpg)
 
 Important components\:
 
@@ -700,6 +710,7 @@ Instead of depending entirely on information learned during training, the model 
 3. A retrieval system searches relevant documents.
 4. Relevant information is supplied to the LLM.
 5. The LLM generates an answer using the retrieved context.
+![](../images/llm/rag-working.jpg)
 
 **Advantages\:**
 
@@ -763,6 +774,7 @@ Historical milestones are based on the development of language modeling architec
 Understanding the historical development makes it easier to understand the architecture of current LLMs.
 
 Modern LLMs generally follow this pipeline\:
+![](../images/llm/llm-working.jpg)
 
 ### Step 1: Data Collection
 
