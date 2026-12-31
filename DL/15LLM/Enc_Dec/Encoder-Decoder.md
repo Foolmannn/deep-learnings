@@ -1,4 +1,5 @@
 
+https://arxiv.org/pdf/1409.3215
 
 # Encoder–Decoder Architecture in Deep Learning (Detailed Notes)
 
