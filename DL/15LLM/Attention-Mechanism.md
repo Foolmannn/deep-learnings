@@ -32,6 +32,8 @@ While generating the French word `chat`, the model should focus more on the Engl
 
 Similarly, while generating `tapis`, it should focus more on `mat`\.
 
+![](../images/llm/attention/seq2seq_attention.jpg)
+
 The attention mechanism learns these relationships automatically.
 
 For example\:
@@ -84,6 +86,9 @@ $$
 The decoder uses this context to generate the output.
 
 ### Encoder-Decoder with Attention
+
+![](../images/llm/attention/seq-attention.jpg)
+
 Now, instead of using only the final hidden state, the decoder can access every encoder hidden state.
 
 $$
@@ -493,6 +498,8 @@ $$
 7. Apply Softmax to obtain attention weights.
 8. Calculate the weighted context vector.
 
+![](../images/llm/attention/bahdanau_attention.jpg)
+
 **Advantages\:**
 
 - Flexible similarity calculation.
@@ -540,6 +547,7 @@ $$
 Here, the `General` version uses a learnable transformation matrix.
 
 The `Dot` version directly calculates the dot product.
+![](../images/llm/attention/dot_product.jpg)
 
 **Advantages\:**
 
@@ -584,6 +592,7 @@ What does `it` refer to?
 The model needs to understand the relationship between `it` and `animal`\.
 
 Self-attention allows the representation of `it` to incorporate information from `animal` and other relevant tokens.
+![](../images/llm/attention/self_att_heatmap.jpg)
 
 ### How does self-attention work?
 
@@ -689,6 +698,7 @@ Multi-head attention solves this by running multiple attention mechanisms in par
 **Definition\:**
 
 Multi-head attention is an extension of self-attention where multiple independent attention heads learn different relationships and representations from the same input sequence.
+![](../images/llm/attention/multi_head_attention.jpg)
 
 ### Mathematical formulation
 
@@ -788,6 +798,8 @@ During autoregressive training\:
 - `machine` can attend to `I`, `love`, `machine`\.
 - `learning` can attend to all four tokens.
 
+![](../images/llm/attention/causal_attention_mask.jpg)
+
 ### Mathematical representation
 
 We introduce a mask matrix $M$\:
@@ -844,6 +856,8 @@ In decoder cross-attention\:
 | Key (K) | Encoder outputs |
 | Value (V) | Encoder outputs |
 
+![](../images/llm/attention/cross_attention.jpg)
+
 Mathematically\:
 
 $$
@@ -884,6 +898,7 @@ The Transformer architecture was introduced in the 2017 research paper\:
 Attention Is All You Need\.
 
 It replaced recurrent processing with attention-based processing.
+![](../images/llm/attention/enc_dec_multi_head_attention.jpg)
 
 ### Encoder structure
 
@@ -970,6 +985,7 @@ The positional encoding is added to the token embedding\:
 $$
 X=Embedding+PositionalEncoding
 $$
+![](../images/llm/attention/positional_encoding.jpg)
 
 Modern architectures can use other positional methods, including learned positional embeddings and RoPE (Rotary Position Embedding).
 
@@ -1233,12 +1249,14 @@ Let's compare the architectures you have learned so far.
 **Evolution of sequence modeling**
 
 (1\. Traditional RNN)
+![](../images/llm/attention/traditional_rnn.jpg)
 
 Processes tokens sequentially, passing hidden states forward.
 
 ---
 
 (2\. LSTM / GRU)
+![](../images/llm/attention/lstm_gru.jpg)
 
 Uses gating mechanisms to manage information and improve long-term dependency learning.
 
@@ -1251,7 +1269,7 @@ Decoder dynamically accesses relevant encoder hidden states.
 ---
 
 (4\. Transformer)
-
+![](../images/llm/attention/transformer_attention.jpg)
 Uses self-attention, multi-head attention and feed-forward networks instead of recurrent sequence processing.
 
 The key transition is that traditional RNNs rely on sequential hidden-state propagation, whereas Transformers use attention to directly establish relationships between tokens.
